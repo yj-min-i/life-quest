@@ -1,5 +1,5 @@
-const CACHE = 'fq-8dd6b1ea87';
-const PRECACHE = ["./","assets/index-Dl_XsJmQ.js","assets/index-EbiEzT2w.css","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const CACHE = 'fq-59987fdd';
+const PRECACHE = ["./","assets/index-lq59987fdd.js","assets/index-EbiEzT2w.css","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
